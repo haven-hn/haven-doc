@@ -5,6 +5,10 @@ any time, without the Haven app: you don't need Haven's servers, its API or
 its sponsored gas. Haven being offline is one reason to use it; wanting your
 money somewhere else is just as good a reason.
 
+> **Use it at your own risk.** The script moves real funds with your keys.
+> Haven provides it as is, with no warranty (see [LICENSE](LICENSE)), and
+> can't reverse or recover a transaction it sends.
+
 This script works with your account's **public balance**: the tokens your
 Starknet address holds outside the privacy pool. It checks your Owner key,
 shows that balance and sends it to another wallet. The Owner key never leaves
